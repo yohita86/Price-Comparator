@@ -1,25 +1,30 @@
 /** @type {import('tailwindcss').Config} */
-export default {
+module.exports = {
   content: [
-    "./index.html",
-    "./src/**/*.{js,jsx,ts,tsx}",
+    './src/pages/**/*.{js,ts,jsx,tsx,mdx}',
+    './src/components/**/*.{js,ts,jsx,tsx,mdx}',
+    './src/app/**/*.{js,ts,jsx,tsx,mdx}',
   ],
   theme: {
     extend: {
       colors: {
-        dark: "#0a0a0a",
-        light: "#ffffff",
-        neon: "#c299ff",      // lila neon
-        neonSoft: "#e0cfff",  // hover delicado
+        dark: '#0a0a0a',
+        light: '#f5f5f5',
+        neon: '#00ffff',
       },
       fontFamily: {
-        poppins: ["Poppins", "sans-serif"],
-        orbitron: ["Orbitron", "sans-serif"],
+        orbitron: ['Orbitron', 'monospace'],
+      },
+      backgroundImage: {
+        'dark-gradient': 'linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 100%)',
       },
       boxShadow: {
-        glow: "0 0 15px #c299ff", // glow lila suave
+        glow: '0 0 20px rgba(0, 255, 255, 0.3)',
+      },
+      dropShadow: {
+        glow: '0 0 10px rgba(0, 255, 255, 0.5)',
       },
     },
   },
   plugins: [],
-};
+}
